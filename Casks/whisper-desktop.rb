@@ -26,8 +26,9 @@ cask "whisper-desktop" do
 
     caveats <<~EOS
         Whisper Desktop is not signed with an Apple Developer certificate.
-        If macOS blocks opening it, either install with:
-          brew install --cask --no-quarantine Athesto/tap/whisper-desktop
-        or remove quarantine after installation:
+        If macOS blocks opening it, run:
           xattr -dr com.apple.quarantine "/Applications/Whisper-Desktop.app"
     EOS
+end
+
+
